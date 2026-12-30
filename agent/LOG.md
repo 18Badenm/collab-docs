@@ -37,3 +37,4 @@ Append only, newest at the bottom. Format: `time | agent | task | type | message
 - 2026-12-29 19:14 | google-signin | - | NOTE | User asked for a git commit: whole project committed on main (first commit, no remote, not pushed).
 - 2026-12-29 19:17 | google-signin | T7 | NOTE | User asked for a 3-minute video: VIDEO_SCRIPT.md rewritten around the user's own decisions (taken from the session transcripts). Not committed; not in the zip by design.
 - 2026-12-29 19:18 | google-signin | - | NOTE | User asked for a private GitHub repo: 18Badenm/collab-docs, main pushed. Commit and push only when the user asks.
+- 2026-12-29 19:19 | google-signin | T7 | NOTE | AI_WORKFLOW.md: added the user's design rejection and the decision to keep Google sign-in; zip refreshed and matches the project.

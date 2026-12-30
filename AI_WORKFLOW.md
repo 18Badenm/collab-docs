@@ -26,9 +26,9 @@ Claude Code in the Claude desktop app: Claude Opus 5.6 for planning and checking
 - A paragraph-length limit meant to solve that was dropped: it did not bound the worst case. I stopped a stress test that was running too long.
 - The Markdown library's token walker was replaced after it took seconds on long lists.
 - The public name was changed from the company's name, so a demo does not look like an official product.
-
 - Sharing started as a fixed list of demo users. I tried it, could not share with another address, and asked for sharing by email. Signing in with only an email address was then replaced by Google sign-in, because anyone could have typed someone else's address. I also asked for Share and Delete on the home page.
-- A second AI session restyled the pages; the two coordinated through a shared log.
+- I rejected the first visual design and asked for a much simpler, minimal one. A second AI session restyled the pages; the sessions coordinated through a shared log.
+- One AI session advised submitting without Google sign-in, because demo users meet the assignment and it adds setup. I kept it, because I wanted real accounts stored in the database. The demo users stayed, so reviewers do not need a Google account.
 
 ## Verification
 
