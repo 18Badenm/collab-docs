@@ -1,0 +1,7 @@
+.env*
+.claude
+.pgdata
+agent
+PROMPT.md
+CLAUDE.md
+submission

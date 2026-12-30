@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.pgdata/
+.vercel/
+.claude/
+.env*
+!.env.example
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+next-env.d.ts
+.vercel
+submission
