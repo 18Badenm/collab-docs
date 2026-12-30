@@ -26,7 +26,7 @@ Last updated: 2026-12-29.
 - Only Gmail and Workspace (`hd`) accounts are accepted: Google is not authoritative for other addresses.
 - Public app name is "Collab Docs". `permissions.ts` (T4) and the login/id checks in `serializers.ts` (T3) were written early because T2 needed them.
 - The comment-only route files for link configuration and accesses were removed because they break `next build`. T4 creates them.
-- Node 24: run `nvm use` in each new shell. The first commit is on `main`; there is no remote yet.
+- Node 24: run `nvm use` in each new shell. The first commit is on `main`; the remote is the private GitHub repo `18Badenm/collab-docs`.
 - Current task state is in `agent/`, not here.
 
 ## Role and working rules
